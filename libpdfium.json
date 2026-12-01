@@ -1,10 +1,10 @@
 {
-  "tag": "chromium/8179",
+  "tag": "chromium/8193",
   "hashes": {
-    "aarch64-linux-gnu": "sha256-IkkT7qirlmx0QyK178CKoiS60XAPwQ2B8wfaNMLrXO8=",
-    "aarch64-linux-musl": "sha256-2Lpz/JS8/qImaTr3HqIfw6d1NjC6lO7acfpE1EbrSRM=",
-    "x86_64-linux-gnu": "sha256-+I0UiTYKi2/O2zKE+sPfO0dPB+e4Ffc5YN700JDcaw0=",
-    "x86_64-linux-musl": "sha256-pQI3y0wKeRyk1eXrxTXppmn6mnKa/AYFtw6ytyotYsw=",
-    "aarch64-apple-darwin": "sha256-RaQmBybimvV2x8yxSDyxiTj/zsr1+nLkpFcykiYoQf8="
+    "aarch64-linux-gnu": "sha256-Twz8gliTvO3w71l2E16sseDK2gB1MeQCxsXHo4vWgVk=",
+    "aarch64-linux-musl": "sha256-y/ZoY9YEkYi+bJf8bBKbs5x09pnRrLtED61kuOSkPtI=",
+    "x86_64-linux-gnu": "sha256-wYaBS6STodjIlV/AL+eFerbTxL7F6Mi37bz5D+lwd2M=",
+    "x86_64-linux-musl": "sha256-wGNAYHSU8kXsXQiGGNuZqo8Y+6hpHtXo+t3952ow+4E=",
+    "aarch64-apple-darwin": "sha256-NoyTNjfJpncCZOQgVqgdGfOHo337VBGsSfF2MYQXISI="
   }
 }
