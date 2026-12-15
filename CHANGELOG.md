@@ -4,6 +4,10 @@
 
 ### Changed
 
+- Built against libpdfium chromium/8206.
+
+### Changed
+
 - Built against libpdfium chromium/8193.
 
 ### Changed
